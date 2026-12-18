@@ -116,3 +116,5 @@ outputs/Promo/preview/*.jpg
 .DS_Store
 Thumbs.db
 *.tmp
+
+work/watch.py
